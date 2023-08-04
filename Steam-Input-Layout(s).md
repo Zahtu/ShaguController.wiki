@@ -1,0 +1,18 @@
+# Adjustments to the Steam Input Layout
+
+![grafik](https://github.com/Zahtu/ShaguController/assets/5470014/13befcdb-81d9-4d66-8ce9-4d6d464afefb)
+
+## Description
+This layout offers following keybinding:
+- The A,B,X,Y Buttons are set to action bar element 2,3,4,5 respectively and set the right layout of the addon
+- The right central Button is set to R1 - and represents the 1 Keybind - where your normal attack(melee) would typically be 
+- The Down, Right, Left, Up Buttons are set to action bar element 7,8,9,10 respectively and set the left layout of the addon
+- The left central Button is set to L1 - and represents the 5 Keybind
+- R2 and L2 are used to switch action bars next or previos 
+ - That way, the same layout of the A,B,X,Y and Down, Right, Left, Up, L1 and R1 Buttons are also applied to the next action bar and so on, which serves the prupose to place your spells in a similar manner to the first one - i.e. you can place your secondary attack (shoot, wand etc.) on second bar 1 Keybind
+
+- R3 Button is used to jump
+- L4 Button is used for chat - you don't really need chat that much on playing and the steamdecks On-Screen keyboard is rly not that well suited to chating in-game
+- Right Trackpad is used to move the mouse and do left click
+- L3 is used to right click - which you need especially for npc interaction
+
