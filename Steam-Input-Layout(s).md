@@ -1,4 +1,4 @@
-# Adjustments to the Steam Input Layout
+# Zahtu's Layout
 
 ![grafik](https://github.com/Zahtu/ShaguController/assets/5470014/13befcdb-81d9-4d66-8ce9-4d6d464afefb)
 
@@ -15,4 +15,7 @@ This layout offers following keybinding:
 - L4 Button is used for chat - you don't really need chat that much on playing and the steamdecks On-Screen keyboard is rly not that well suited to chating in-game
 - Right Trackpad is used to move the mouse and do left click
 - L3 is used to right click - which you need especially for npc interaction
-
+- Left Trackpad is used for a Virtual Menu - i have bags, character, spellbook, map, quest log and social interactions there
+- L5 and R5 are used for camera zoom-in and -out - you especially need that on bigger races, as i noticed the default camera position otherwise always needs adjustments
+- Left Stick is used for Movement - note that i placed arrow up and arrow down instead of W and S Bind there. That way, you can also navigate in the character selection screen
+- Right Stick is used for camera Movement
