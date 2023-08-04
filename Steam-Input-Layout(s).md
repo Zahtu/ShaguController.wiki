@@ -17,5 +17,10 @@ This layout offers following keybinding:
 - L3 is used to right click - which you need especially for npc interaction
 - Left Trackpad is used for a Virtual Menu - i have bags, character, spellbook, map, quest log and social interactions there
 - L5 and R5 are used for camera zoom-in and -out - you especially need that on bigger races, as i noticed the default camera position otherwise always needs adjustments
-- Left Stick is used for Movement - note that i placed arrow up and arrow down instead of W and S Bind there. That way, you can also navigate in the character selection screen
+- Left Stick is used for Movement - note that i placed arrow up and arrow down instead of W and S Bind there. That way, you can also navigate in the character selection screen (and with L4 Button enter)
 - Right Stick is used for camera Movement
+
+## R4 is still unused - Ideas i have:
+ - group member selection (heal) or self-selection
+ - LFT open up (TWoW) - but could also be placed in the virtual menu
+ - Target of my target - selection -- if thats possible with the keybind menu of WoW
