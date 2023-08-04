@@ -24,3 +24,4 @@ This layout offers following keybinding:
  - group member selection (heal) or self-selection
  - LFT open up (TWoW) - but could also be placed in the virtual menu
  - Target of my target - selection -- if thats possible with the keybind menu of WoW
+ - Stance Bar, Pet Bar, Druid Forms etc. - maybe switching to a subactionset which has the required elements in a radialmenu bound to the left trackpad instead of the menu interactions
